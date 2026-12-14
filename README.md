@@ -1,6 +1,6 @@
 # Hi, I'm Enoch 👋
 
-I'm an AI Engineering student at Vistula University in Warsaw, working towards becoming an AI engineer. I'm intrigued by 1s and 0s, and I like building practical AI tools for real businesses, especially in Zimbabwe: LLM apps, RAG chatbots, agents and automation, mostly in Python.
+I'm an AI Engineering student based in Warsaw. Computers have fascinated me ever since I saw the light of day, and I like building practical AI tools for real businesses, especially in Zimbabwe: LLM apps, RAG chatbots, agents and automation, mostly in Python.
 
 I learn by building, and this GitHub is where I share that work.
 
@@ -15,10 +15,6 @@ I learn by building, and this GitHub is where I share that work.
 - Secure, production-ready AI systems
 - AI and machine learning engineering
 - Python, TypeScript and building web apps end to end
-
-### Open to
-
-Internships, apprenticeships and freelance projects in AI, automation and software development.
 
 ### Let's connect
 
