@@ -1,6 +1,6 @@
 # Hi, I'm Enoch 👋
 
-I'm an AI Engineering student based in Warsaw. Computers have fascinated me ever since I saw the light of day, and I like building practical AI tools for real businesses, especially in Zimbabwe: LLM apps, RAG chatbots, agents and automation, mostly in Python.
+I'm an AI Engineering student based in Warsaw. Computers have fascinated me ever since I saw the light of day, and studying AI showed me how much they can do for real businesses. That's why I build practical AI tools, especially for businesses in Zimbabwe: LLM apps, RAG chatbots, agents and automation, mostly in Python.
 
 I learn by building, and this GitHub is where I share that work.
 
